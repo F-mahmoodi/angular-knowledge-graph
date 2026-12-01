@@ -1,5 +1,6 @@
 # Angular Knowledge Graph Viewer — Interactive Graph Visualization Component (D3 Alternative)
 
+[![npm](https://img.shields.io/npm/v/angular-knowledge-graph.svg)](https://www.npmjs.com/package/angular-knowledge-graph)
 [![CI](https://github.com/F-mahmoodi/angular-knowledge-graph/actions/workflows/ci.yml/badge.svg)](https://github.com/F-mahmoodi/angular-knowledge-graph/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Angular 22](https://img.shields.io/badge/Angular-22-dd0031.svg)
@@ -108,9 +109,6 @@ npm install angular-knowledge-graph
 ```
 
 Requires Angular **22.2+** (`@angular/core`, `@angular/common`).
-
-> Until the first npm release, install it from source:
-> `npm ci && npm run pack:lib`, then `npm install path/to/angular-knowledge-graph-0.1.0.tgz` in your app.
 
 ## Quick start: display a knowledge graph in Angular
 
